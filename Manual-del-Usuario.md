@@ -18,3 +18,18 @@ Para crear una publicación debemos seguir una serie de paso y rellenar una seri
 2. En este paso escribiremos los detalles de la mascota según señale el formulario y sea necesario, algunos campos son opcionales por lo tanto es posible dejarlos en blanco.
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208500893-0b290afa-1edc-4189-9e4c-3b7679cd8ac8.png)
+
+## Datos Personales
+
+3. En este apartado le pide al usuario información sobre ubicación y contacto.
+
+![imagen](https://user-images.githubusercontent.com/115096955/208501309-4c53cad4-96c3-41af-8314-8c1dc205f99a.png)
+
+## Completar
+
+4. Paso final es enviar el formulario completado, es posible volver a otras etapas del formulario en caso de que falte algun dato importante.
+
+![imagen](https://user-images.githubusercontent.com/115096955/208501434-4a368194-6ff9-48f5-affd-4863f1094fc6.png)
+
+
+
