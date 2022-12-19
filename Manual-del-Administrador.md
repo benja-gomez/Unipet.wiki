@@ -16,3 +16,5 @@ Este apartado permite al administrador tener una vista general de todos los post
  - Completo (Finalizado o Zanjado)
  - Cancelado
 
+![imagen](https://user-images.githubusercontent.com/115096955/208497019-988fe6e4-193f-4392-b520-0615788f16ee.png)
+
