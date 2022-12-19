@@ -18,3 +18,6 @@ Este apartado permite al administrador tener una vista general de todos los post
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208497019-988fe6e4-193f-4392-b520-0615788f16ee.png)
 
+Como administrador es posible manejar las publicaciones y si hace falta deshacerlas.
+
+![imagen](https://user-images.githubusercontent.com/115096955/208497236-65527abe-bfa7-4446-9203-8c5d7c471405.png)
