@@ -19,7 +19,7 @@ En el blog podrás encontrar información de interés que los usuarios comparten
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208506594-8939eac0-9ced-4efb-a8a1-984a3852ad77.png)
  
-#Chat con otros usuarios
+# Chat con otros usuarios
 
 Al hacer click en tu nombre en la barra de navegación se desplegará una serie de opciones, entre ellas los chats recientes en los cuales has participado.
 
