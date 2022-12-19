@@ -18,6 +18,11 @@ Este apartado permite al administrador tener una vista general de todos los post
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208497019-988fe6e4-193f-4392-b520-0615788f16ee.png)
 
+Al momento de aceptar una publicación en la web el administrador contará con las respectivas opciones.
+
+![imagen](https://user-images.githubusercontent.com/115096955/208497563-bf2a56ed-6be4-4a35-9435-6fea9bf811d9.png)
+
+
 Como administrador es posible manejar las publicaciones y si hace falta deshacerlas.
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208497311-3567c84e-8944-40ab-97c8-dfdac3069d47.png)
