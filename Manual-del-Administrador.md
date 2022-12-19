@@ -22,6 +22,10 @@ Al momento de aceptar una publicación en la web el administrador contará con l
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208497563-bf2a56ed-6be4-4a35-9435-6fea9bf811d9.png)
 
+Al aceptar la publicación esta cambia de estado "Pendiente" a "Aprobado" y se muestra en el feed de publicaciones.
+
+![imagen](https://user-images.githubusercontent.com/115096955/208498251-0a2f6109-bf2c-494d-ba92-d539b16ae833.png)
+
 
 Como administrador es posible manejar las publicaciones y si hace falta deshacerlas en caso de que algun usuario haya editado su publicación para hacer spam o promocionar algo externo, con esto evitamos que hayan publicaciones promocionales y mantener orden dentro de la web.
 
