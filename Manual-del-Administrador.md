@@ -26,6 +26,7 @@ Al aceptar la publicación esta cambia de estado "Pendiente" a "Aprobado" y se m
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208498251-0a2f6109-bf2c-494d-ba92-d539b16ae833.png)
 
+De forma contraria si seleccionamos rechazar, la publicación adopta el estado de "Rechazado" y esta permanece visible en el apartado de "Rechazado" en el panel de administrador donde se puede volver a revisar y aceptar.
 
 Como administrador es posible manejar las publicaciones y si hace falta deshacerlas en caso de que algun usuario haya editado su publicación para hacer spam o promocionar algo externo, con esto evitamos que hayan publicaciones promocionales y mantener orden dentro de la web.
 
