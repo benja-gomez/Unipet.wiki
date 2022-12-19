@@ -23,6 +23,6 @@ Al momento de aceptar una publicación en la web el administrador contará con l
 ![imagen](https://user-images.githubusercontent.com/115096955/208497563-bf2a56ed-6be4-4a35-9435-6fea9bf811d9.png)
 
 
-Como administrador es posible manejar las publicaciones y si hace falta deshacerlas.
+Como administrador es posible manejar las publicaciones y si hace falta deshacerlas en caso de que algun usuario haya editado su publicación para hacer spam o promocionar algo externo, con esto evitamos que hayan publicaciones promocionales y mantener orden dentro de la web.
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208497311-3567c84e-8944-40ab-97c8-dfdac3069d47.png)
