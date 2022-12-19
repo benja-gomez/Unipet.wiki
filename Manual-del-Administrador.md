@@ -20,4 +20,4 @@ Este apartado permite al administrador tener una vista general de todos los post
 
 Como administrador es posible manejar las publicaciones y si hace falta deshacerlas.
 
-![imagen](https://user-images.githubusercontent.com/115096955/208497236-65527abe-bfa7-4446-9203-8c5d7c471405.png)
+![imagen](https://user-images.githubusercontent.com/115096955/208497311-3567c84e-8944-40ab-97c8-dfdac3069d47.png)
