@@ -12,3 +12,9 @@ Para crear una publicación debemos seguir una serie de paso y rellenar una seri
 1. Tipo de publicación, en este paso debemos especificar que tipo de animal y el proposito de la publicación, si es búsqueda de mascota o encuentro de una mascota 
 
 ![imagen](https://user-images.githubusercontent.com/115096955/208500226-5a6f8dfb-53cf-4c36-904e-738a45021e5f.png)
+
+## Detalles Mascota
+
+2. En este paso escribiremos los detalles de la mascota según señale el formulario y sea necesario, algunos campos son opcionales por lo tanto es posible dejarlos en blanco.
+
+![imagen](https://user-images.githubusercontent.com/115096955/208500893-0b290afa-1edc-4189-9e4c-3b7679cd8ac8.png)
