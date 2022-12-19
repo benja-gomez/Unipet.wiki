@@ -3,6 +3,8 @@ Al ingresar al panel de Administración contara con una diversidad de opciones, 
 1. Administración del sitio web.
  - Panel Administración
 
+![imagen](https://user-images.githubusercontent.com/115096955/208496926-7836d2cf-0405-4d73-ab03-35d21a27b6a1.png)
+
 
 Este apartado permite al administrador tener una vista general de todos los posts que hay en la página actualmente, los cuales es posible filtrar por:
 
